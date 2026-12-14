@@ -1,0 +1,28 @@
+name: Community checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+      - run: npm run test:ui
+      - run: docker compose config --quiet
+      - run: docker compose up -d --build --wait --wait-timeout 90
+      - run: |
+          curl -fsS http://localhost:3000/health | grep '"ok":true'
+          curl -fsS -H 'Origin: http://localhost:3000' -H 'Content-Type: application/json' -d '{"action":"state"}' http://localhost:3000/api | grep '"setup":true'
+      - if: always()
+        run: docker compose down

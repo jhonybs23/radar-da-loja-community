@@ -1,0 +1,14 @@
+*
+!package.json
+!build.js
+!server.js
+!db.js
+!001.sql
+!web/
+web/*
+!web/app.js
+!web/style.css
+!web/index.html
+!web/modelo.csv
+!web/mark.svg
+!LICENSE

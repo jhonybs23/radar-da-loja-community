@@ -1,0 +1,22 @@
+name: Bug report
+description: Report an unexpected result with synthetic data
+body:
+  - type: markdown
+    attributes:
+      value: Use private reporting for security concerns. Never attach store records or credentials.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps and smallest fictional example
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Version, OS, browser and installation method
