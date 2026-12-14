@@ -39,6 +39,16 @@ Para cadastrar o administrador, saia da demonstração e consulte o código priv
 
 </details>
 
+## Experiência do mantenedor
+
+Mantenho três aplicações web em produção. Essa experiência orienta os cuidados que adoto neste projeto com a integridade dos dados, o controle de acesso e as atualizações.
+
+- [Radar Indiana](https://radarindiana.com/) acompanha as vendas e metas das equipes das lojas.
+- [Zelora Agenda](https://zeloraagenda.com/) ajuda prestadores de serviços a gerenciar agendamentos e a rotina do negócio.
+- [Frizzy Barbearia](https://frizzybarbearia.com/) organiza as reservas e a agenda diária da barbearia.
+
+O código e os dados desses sistemas comerciais permanecem privados. A adoção da Community Edition é acompanhada separadamente.
+
 ## Arquitetura
 
 ```mermaid

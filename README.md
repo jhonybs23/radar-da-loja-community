@@ -39,6 +39,16 @@ For your own store, exit the demo and retrieve the private setup code with `dock
 
 </details>
 
+## Maintainer experience
+
+I maintain three live web applications. Operating them informs how I approach data integrity, access control and upgrades in this project.
+
+- [Radar Indiana](https://radarindiana.com/) tracks sales and targets for retail teams.
+- [Zelora Agenda](https://zeloraagenda.com/) helps service providers manage appointments and daily operations.
+- [Frizzy Barbearia](https://frizzybarbearia.com/) manages bookings and the daily schedule of a barbershop.
+
+These commercial systems have separate, private code and data. Their usage is independent of Community Edition adoption.
+
 ## Architecture
 
 ```mermaid
