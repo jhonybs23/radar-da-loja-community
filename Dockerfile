@@ -1,10 +1,10 @@
-FROM node:24-bookworm-slim AS build
+FROM node:26-bookworm-slim AS build
 WORKDIR /src
 COPY LICENSE package.json build.js server.js db.js 001.sql ./
 COPY web/ web/
 RUN node build.js
 
-FROM node:24-bookworm-slim
+FROM node:26-bookworm-slim
 WORKDIR /app
 RUN mkdir /data && chown node:node /data
 COPY --from=build /src/dist/ ./
